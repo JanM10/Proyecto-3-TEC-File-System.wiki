@@ -1,0 +1,2 @@
+## Algoritmo de Huffman
+El Algoritmo de Huffman es un algoritmo utilizado para construir códigos de Huffman, donde se pueden codificar _n_ cantidad de palabras a números binarios. En TEC File System, este algoritmo se utiliza para 
