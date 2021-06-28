@@ -17,3 +17,6 @@ El Controller Node se encarga de la gestión de almacenamiento y estructura de c
 
 ### Funcionalidad
 Al iniciar la aplicación, se le pide al usuario si va a buscar o insertar datos en la base de datos. En caso de querer insertar datos, se hace uso de una aplicación dentro del Controller Node, llamada **ceROBOT**, donde recibe una carpeta como parámetro. Después, abre todos los libros dentro de ella y los inserta dentro del RAID, para poder almacenarlos. Si el usuario quiere buscar libros específicos, debe hacer uso de la aplicación llamada **ceSEARCH**, también dentro del Controller Node, donde se ingresan palabras clave y se retornan los libros que coincidan con la búsqueda.
+
+## Diagrama de Clases
+![](https://github.com/JanM10/Proyecto-3-TEC-File-System/blob/main/Proyecto%203%2C%20Datos%202.png)
