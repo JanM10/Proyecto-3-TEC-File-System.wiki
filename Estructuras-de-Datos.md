@@ -1,5 +1,23 @@
 ## Arreglos
-Ambos juegos utilizan arreglos para poder almacenar datos y mostrarlos en pantalla, en el BP Game se utiliza para los colores de la cancha y los obstaculos, en el Puzzle Game para mostrar las imagenes en pantalla.
+En TEC File System, lso arreglos se implementan en los json, utilizados para la metadata de los archivos ingresados al sistema.
 
 ## Nodos
-Se utilizan en el algoritmo de Huffman, el nodo contiene adentro un dato, la frecuencia y un puntero hacia el nodo izquierdo y derecho. Estos nodos son utilizados para el arbol binario de Huffman.
+Se utilizan en el algoritmo de Huffman, el nodo contiene adentro un dato, la frecuencia y un puntero hacia el nodo izquierdo y derecho. Estos nodos son utilizados para el árbol binario de Huffman.
+
+    struct Nodo{
+        char dato;
+        int frequiencia;
+        Nodo *izquierda, *derecha;
+    };
+
+
+        Nodo* getNode(char dato, int freq, Nodo* izq, Nodo* der){
+        Nodo* nodo = new Nodo();
+ 
+        nodo->dato = dato;
+        nodo->frequiencia = freq;
+        nodo->izquierda = izq;
+        nodo->derecha = der;
+
+        return nodo;
+    }
